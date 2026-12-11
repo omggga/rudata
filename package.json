@@ -21,7 +21,7 @@
     "husky": "^0.14.3",
     "mocha": "^12.0.1",
     "prettier": "^1.11.1",
-    "pretty-quick": "^1.4.1"
+    "pretty-quick": "^4.2.2"
   },
   "volta": {
     "node": "18.16.0"
